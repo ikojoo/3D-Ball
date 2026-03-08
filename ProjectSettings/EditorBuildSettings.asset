@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Fantasy Skybox FREE/Scenes/TitleScreen.unity
+    guid: cb212273f7d954f5080eb7cb0b9fce8f
+  - enabled: 1
+    path: Assets/Scenes/LEVEL1.unity
+    guid: 2abca1cddf17740b39089a1146a7695d
+  - enabled: 1
+    path: Assets/Scenes/LEVEL2.unity
+    guid: 32ac49ca0ffdb421fbc9b6bad9d6d451
+  - enabled: 1
+    path: Assets/Scenes/LEVEL3.unity
+    guid: d0b4bd76ff67b4ca9bbcb29b1ef43a96
+  - enabled: 1
+    path: Assets/Scenes/LEVEL4.unity
+    guid: d6f08eaaf1d7f4cc0a3d0b90abcb6b18
+  - enabled: 1
+    path: Assets/Scenes/LEVEL5.unity
+    guid: 14a09268d889f43efbc881bb300a57bb
+  - enabled: 1
+    path: Assets/Scenes/LEVEL6.unity
+    guid: 2856391fb3c9a4494ba2b8201a463a8e
+  - enabled: 1
+    path: Assets/Scenes/LEVEL7.unity
+    guid: e08ef2e12c8ea40a3bf0135bfdca04ac
+  - enabled: 1
+    path: Assets/Scenes/LEVEL8.unity
+    guid: 8774220d6403e4096a84d9470878f34d
+  - enabled: 1
+    path: Assets/Scenes/LEVEL9.unity
+    guid: 15e7f50e7038b4b8089b23f751c15452
+  - enabled: 1
+    path: Assets/Scenes/LEVEL10.unity
+    guid: 15124b9e130fc406d91d5906fd2cdf66
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  m_UseUCBPForAssetBundles: 0
